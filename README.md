@@ -94,6 +94,17 @@ Twelve of these plugins are in the official Hermes Agent plugin catalog. Each on
 | [coachapp](https://github.com/percyhendrux123-prog/coachapp) | Open-source coaching app: programs, nutrition, check-ins and messaging for coaches and their clients. |
 | [Axiom-deploy](https://github.com/percyhendrux123-prog/Axiom-deploy) | The Deploy Axiom website. Static, with a test suite. |
 
+## Security tools for agents
+
+Defensive tools for one question: what can an agent, or code an agent runs, reach and change, and can you prove it afterward? Each one is local, uses only the Python standard library, and says in its README what it cannot see.
+
+| Repo | What it does |
+|---|---|
+| [caution-wet-paint](https://github.com/percyhendrux123-prog/caution-wet-paint) | Posts a crawl rule, serves each visitor that ignores it a copy of decoy text marked for that session, and keeps a hash-linked log that shows if anyone edits it. Ships as a plugin for both Claude Code and Hermes. |
+| [cua-egress-allowlist](https://github.com/percyhendrux123-prog/cua-egress-allowlist) | Locks a sandbox's outbound traffic to the hostnames you list, using filtered DNS plus a proxy that checks TLS SNI and the HTTP Host header. It runs code you haven't reviewed inside the sandbox and reports every host it tried to reach. |
+| [send-lock-kit](https://github.com/percyhendrux123-prog/send-lock-kit) | A lock that refuses sends by default, the wall behind it, and a test showing why the lock alone isn't enough. |
+| [hermes-gatekeeper](https://github.com/percyhendrux123-prog/hermes-gatekeeper) | Checks outgoing messages against consent, STOP, quiet-hours and no-double-text rules before they send. |
+
 ## Stack
 
 Python, Hermes Agent, Claude, MCP, SQLite, launchd, Netlify, Supabase, Stripe.
