@@ -15,6 +15,12 @@ Most of my public work is the part agent setups usually skip: what an agent may 
 - **Earned trust.** A worker needs fewer approvals as its record of passed checks grows, and "done" means a check passed.
 - **Escalation.** A stuck agent hands the problem to someone who can answer, and the answer comes back with evidence.
 
+## Why I open-source this
+
+Most agent frameworks focus on what an AI can do and skip the controls on what it may do without asking. I run businesses where one wrong message costs money and a client's trust, so I built those controls for myself. I share them so other operators, founders and small teams don't have to learn the same lessons the hard way.
+
+> **Scope and intent.** Everything here is defensive: governance, containment and audit logging for people running their own AI agents. These tools stop unapproved outbound actions, enforce allowlists and keep logs that show tampering. Words like *decoy*, *exfiltrate* or *tamper* in these repos describe what the tools catch or test against, or a trap set on your own site for visitors who ignore its rules. Nothing here reaches into anyone else's systems.
+
 ## Start here
 
 | Repo | What it is |
