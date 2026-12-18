@@ -6,7 +6,7 @@ AI writes the code. I decide what gets built, review it, verify it and own the r
 
 ## What I build
 
-My own two businesses run on a team of agents every day. One operator agent takes requests and routes them. Specialist agents do the work on a shared task board, each with its own tools and an approval boundary. I also put agents on clients' own machines, and when one gets stuck it escalates to mine.
+My own two businesses run on a roster of seventeen AI agents plus the orchestrator (as of Dec 17, 2026). The orchestrator takes requests and routes them. Specialist agents do the work on a shared task board, each with its own tools and an approval boundary. I also put agents on clients' own machines, and when one gets stuck it escalates to mine. Every finished job goes into an evidence ledger: 1,174 outcomes on record, 259 verified against recorded evidence, 166 with a failure caught and recovered (as of Dec 17, 2026). Building since spring 2026; Deploy Axiom LLC formed October 2026.
 
 Most of my public work is the part agent setups usually skip: what an agent may do without asking.
 
@@ -34,6 +34,23 @@ Most agent frameworks focus on what an AI can do and skip the controls on what i
 
 Each README says what the tool cannot see, and how to run its tests.
 
+## Defense tools
+
+Tools that protect an owner's own agents, site and machines. Each line is the repo's own description.
+
+| Repo | What it is |
+|---|---|
+| [very-scary-canaries](https://github.com/percyhendrux123-prog/very-scary-canaries) | A canary an AI agent can't tell from the real thing, that marks what it takes and keeps a record nobody can quietly edit. |
+| [axiom-shield](https://github.com/percyhendrux123-prog/axiom-shield) | Defensive guardrails for AI agents: pin tool definitions (M3) and require owner approval after untrusted input (M1). Hermes plugin + Claude Code mod. |
+| [axiom-safe-tools](https://github.com/percyhendrux123-prog/axiom-safe-tools) | Free on-device safety tools for people who aren't technical. Pause card, Second look, Photo Safe, Package check, Exposure snapshot, Key leash, Clean agent browser, Memory check-up. MIT. |
+| [caution-wet-paint](https://github.com/percyhendrux123-prog/caution-wet-paint) | Posted warning. Marked copies. A record nobody can quietly edit. |
+| [send-lock-kit](https://github.com/percyhendrux123-prog/send-lock-kit) | A default-deny Hermes plugin, the container wall behind it, and the test that shows why the plugin alone is not enough. |
+| [hermes-tripwire](https://github.com/percyhendrux123-prog/hermes-tripwire) | Hermes Agent plugin: log every refused agent action and alert the owner. Observer only. |
+
+## Model work
+
+- **Halo verifier adapter.** A LoRA adapter on Gemma 4 that reads a policy, a customer request and an agent's proposed tool call, and answers allow, block or escalate. Built for the White Circle Halo Competition. Our own reported score on 60 held-out examples: macro F1 0.958. No competition placement is claimed. [Model](https://huggingface.co/Percykeith123/gemma4-stage-b-v3-lora-2) · [Code](https://github.com/percyhendrux123-prog/halo/tree/a987-submission)
+
 ## Results
 
 Dated numbers from work that is live, with client identities withheld: [deployaxiom.com/results](https://deployaxiom.com/results/).
@@ -44,7 +61,7 @@ Dated numbers from work that is live, with client identities withheld: [deployax
 
 ## Merged upstream
 
-Fourteen of my plugins are in the official [Hermes Agent plugin catalog](https://github.com/NousResearch/hermes-agent/tree/main/plugin-catalog). Each went through a pull request to [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3Apercyhendrux123-prog+is%3Amerged) and was merged by a maintainer:
+16 of my plugins are in the official [Hermes Agent plugin catalog](https://github.com/NousResearch/hermes-agent/tree/main/plugin-catalog), from [20 merged pull requests](https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3Apercyhendrux123-prog+is%3Amerged) to NousResearch/hermes-agent plus three direct commits (repeat-pause, wet-paint and expect), as of Dec 17, 2026:
 [tripwire](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/tripwire.yaml),
 [run-receipts](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/run-receipts.yaml),
 [chiron](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/chiron.yaml),
@@ -58,7 +75,9 @@ Fourteen of my plugins are in the official [Hermes Agent plugin catalog](https:/
 [hermes-axiom-agent](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/hermes-axiom-agent.yaml),
 [hermes-axiom-coach](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/hermes-axiom-coach.yaml),
 [front-desk](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/front-desk.yaml),
-[handsoff-handoff](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/handsoff-handoff.yaml).
+[handsoff-handoff](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/handsoff-handoff.yaml),
+[wet-paint](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/wet-paint.yaml),
+[expect](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/expect.yaml).
 
 ## The seat: a collection of Hermes plugins
 
