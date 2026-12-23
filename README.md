@@ -61,7 +61,7 @@ Dated numbers from work that is live, with client identities withheld: [deployax
 
 ## Merged upstream
 
-16 of my plugins are in the official [Hermes Agent plugin catalog](https://github.com/NousResearch/hermes-agent/tree/main/plugin-catalog), from [20 merged pull requests](https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3Apercyhendrux123-prog+is%3Amerged) to NousResearch/hermes-agent plus three direct commits (repeat-pause, wet-paint and expect), as of Dec 17, 2026:
+17 of my plugins are in the official [Hermes Agent plugin catalog](https://github.com/NousResearch/hermes-agent/tree/main/plugin-catalog), from [21 merged pull requests](https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3Apercyhendrux123-prog+is%3Amerged) to NousResearch/hermes-agent plus three direct commits (repeat-pause, wet-paint and expect), as of Dec 23, 2026:
 [tripwire](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/tripwire.yaml),
 [run-receipts](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/run-receipts.yaml),
 [chiron](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/chiron.yaml),
@@ -77,7 +77,8 @@ Dated numbers from work that is live, with client identities withheld: [deployax
 [front-desk](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/front-desk.yaml),
 [handsoff-handoff](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/handsoff-handoff.yaml),
 [wet-paint](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/wet-paint.yaml),
-[expect](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/expect.yaml).
+[expect](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/expect.yaml),
+[card-relay](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/card-relay.yaml).
 
 ## The seat: a collection of Hermes plugins
 
@@ -95,6 +96,7 @@ Small plugins that work together so a Hermes agent can hold a role on a team: it
 | Act | [send-lock-kit](https://github.com/percyhendrux123-prog/send-lock-kit) | Refuses sends by default, with a wall behind it. |
 | Prove | [hermes-standing](https://github.com/percyhendrux123-prog/hermes-standing) | A task isn't done because the agent says so. It's done when a check passes. |
 | Hand off | [hermes-handydandy](https://github.com/percyhendrux123-prog/hermes-handydandy) | When a session gets long, it writes a handoff so the next one picks up where this one stopped. |
+| Hand off | [hermes-card-relay](https://github.com/percyhendrux123-prog/hermes-card-relay) | Keeps a long board task going: the worker hands off on the task and a fresh session picks it up. |
 | Hand off | [escalation-desk](https://github.com/percyhendrux123-prog/escalation-desk) | When an agent gets stuck, the problem goes to someone who can answer. |
 | The rules | [hermes-axiom-agent](https://github.com/percyhendrux123-prog/hermes-axiom-agent) | Nine articles the agent works by, and a report of which plugins above enforce each one. |
 
@@ -105,6 +107,7 @@ For builders: observers (tripwire, run-receipts) record and never change what th
 | Repo | What it does |
 |---|---|
 | [hermes-axiom-coach](https://github.com/percyhendrux123-prog/hermes-axiom-coach) | Connects Hermes to the open coach app and runs the Lite fitness calculators as local tools. |
+| [agent-front-door](https://github.com/percyhendrux123-prog/agent-front-door) | A front door for AI agents, with the owner's consent on every action. MCP, any model. |
 | [coachapp](https://github.com/percyhendrux123-prog/coachapp) | Open-source coaching app: programs, nutrition, check-ins and messaging for coaches and their clients. |
 | [Axiom-deploy](https://github.com/percyhendrux123-prog/Axiom-deploy) | The Deploy Axiom website. Static, with a test suite. |
 
