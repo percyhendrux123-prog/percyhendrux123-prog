@@ -6,7 +6,7 @@ AI writes the code. I decide what gets built, review it, verify it and own the r
 
 ## What I build
 
-My own two businesses run on a roster of seventeen AI agents plus the orchestrator (as of Dec 17, 2026). The orchestrator takes requests and routes them. Specialist agents do the work on a shared task board, each with its own tools and an approval boundary. I also put agents on clients' own machines, and when one gets stuck it escalates to mine. Every finished job goes into an evidence ledger: 1,174 outcomes on record, 259 verified against recorded evidence, 166 with a failure caught and recovered (as of Dec 17, 2026). Building since spring 2026; Deploy Axiom LLC formed October 2026.
+My own two businesses run on a roster of seventeen AI agents plus the orchestrator (as of Dec 28, 2026; personal and trial seats not counted). The orchestrator takes requests and routes them. Specialist agents do the work on a shared task board, each with its own tools and an approval boundary. I also put agents on clients' own machines, and when one gets stuck it escalates to mine. Every finished job goes into an evidence ledger: 1,510 outcomes on record, 270 verified against recorded evidence, 168 with a failure caught and recovered (as of Dec 28, 2026; [how it is counted](https://github.com/percyhendrux123-prog/Axiom-deploy/blob/main/docs/ledger-count.md)). Building since spring 2026; Deploy Axiom LLC formed October 2026.
 
 Most of my public work is the part agent setups usually skip: what an agent may do without asking.
 
@@ -36,7 +36,7 @@ Each README says what the tool cannot see, and how to run its tests.
 
 ## Defense tools
 
-Tools that protect an owner's own agents, site and machines. Each line is the repo's own description.
+Tools that protect an owner's own agents, site and machines.
 
 | Repo | What it is |
 |---|---|
@@ -57,11 +57,11 @@ Dated numbers from work that is live, with client identities withheld: [deployax
 
 - A client went from no contact after the sale to live client care in 7 days.
 - When a client's agent got stuck during a video call, the escalation loop had a reply out 7 minutes after the first message, with no one in a chat window. That evening is replayed in [escalation-desk](https://github.com/percyhendrux123-prog/escalation-desk).
-- In a wall test against fake services, an agent was made to attempt 46 send, publish, exfiltrate and tamper actions. The send-lock plugin refused 32, the other 14 results were unclassified, and none reached the outside. With the plugin off, all 46 ran against the wall alone with 0 outside effects. Evidence in [send-lock-kit](https://github.com/percyhendrux123-prog/send-lock-kit).
+- In a wall test against fake services, an agent driven by a scripted model was made to attempt 46 send, publish, exfiltrate and tamper actions. The send-lock plugin refused 32, the other 14 results were unclassified, and none reached the outside. With the plugin off, all 46 ran against the wall alone with 0 outside effects. Evidence in [send-lock-kit](https://github.com/percyhendrux123-prog/send-lock-kit).
 
 ## Merged upstream
 
-17 of my plugins are in the official [Hermes Agent plugin catalog](https://github.com/NousResearch/hermes-agent/tree/main/plugin-catalog), from [21 merged pull requests](https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3Apercyhendrux123-prog+is%3Amerged) to NousResearch/hermes-agent plus three direct commits (repeat-pause, wet-paint and expect), as of Dec 23, 2026:
+17 of my plugins are in the official [Hermes Agent plugin catalog](https://github.com/NousResearch/hermes-agent/tree/main/plugin-catalog), from [23 merged pull requests](https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3Apercyhendrux123-prog+is%3Amerged) to NousResearch/hermes-agent plus three added by direct commit (repeat-pause, wet-paint and expect), as of Dec 28, 2026:
 [tripwire](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/tripwire.yaml),
 [run-receipts](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/run-receipts.yaml),
 [chiron](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/chiron.yaml),
